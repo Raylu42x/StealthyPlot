@@ -1,8 +1,6 @@
 # Guide
 
-## Measure your robot first
-
-If the planner thinks your robot stops harder or reacts faster than it does, it will overshoot. Four short tests fix that.
+## Measure first
 
 | Test | Clear square* | Start |
 |---|---|---|
@@ -11,14 +9,10 @@ If the planner thinks your robot stops harder or reacts faster than it does, it 
 | 3. Top speed, spinning in place | 1.7 m | In the middle |
 | 4. Speeding up and stopping | 2.2 m or more | Its back at one edge |
 
-*For an 83 cm robot. Skip any test you like. Tests 4 and 1 help most against overshooting.
-
-1. Set **StealthyPlot space (m)** on the dashboard to the size of your clear square. Tests that don't fit won't run.
-2. Pick a test under **StealthyPlot Auto** and enable autonomous, with a hand on the disable key. Do it on carpet.
-3. In the planner, open **My robot**, connect, and press **Use these numbers**. Then send to the robot and deploy.
-4. **Pick your real auto again.** Tests don't run in a match, so the robot would just sit there.
-
-If it still overshoots, lower **How hard to drive** in the Robot screen.
+1. Set **StealthyPlot space (m)** on the dashboard to the sizearea. 
+2. Pick a test under **StealthyPlot Auto** and enable autonomous.
+3. In the planner, open **My robot**, connect, and press **Use these numbers**.
+4. Test a real auto
 
 ## Drives
 
